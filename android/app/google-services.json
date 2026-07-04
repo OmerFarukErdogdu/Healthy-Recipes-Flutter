@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "801658166376",
+    "project_id": "saglikliyasam-8a8ec",
+    "storage_bucket": "saglikliyasam-8a8ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801658166376:android:b4fc08c5fdf3cbe0266fdd",
+        "android_client_info": {
+          "package_name": "com.example.saglikli_yasam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8mvPicIc8XjTHU7XdouLslPlnVKKC0dg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
